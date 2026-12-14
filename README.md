@@ -31,7 +31,7 @@ I'm open to Flutter and mobile roles in Egypt and Saudi Arabia.
 
 ## Projects
 
-**[Goldz](https://github.com/aliKhaledIbnAlwalid/Goldz-App)**<br />
+**[Goldz](https://github.com/aliKhaledIbnAlwalid/goldz)**<br />
 Live gold, silver and currency prices for Egypt and Saudi Arabia. Karat calculator, offline caching, Firebase auth with guest mode, full Arabic and English with RTL, light and dark themes.
 <br />
 <sub>`Flutter` · `BLoC` · `Firebase` · `Clean Architecture`</sub>
@@ -51,7 +51,7 @@ Islamic app: Quran with sura browsing, Hadith, Quran radio, tasbeeh counter, Ara
 <br />
 <sub>`Flutter` · `Provider` · `l10n`</sub>
 
-**[Shopping App](https://github.com/aliKhaledIbnAlwalid/Flutter-Shopping-App-Project)**<br />
+**[Shopping App](https://github.com/aliKhaledIbnAlwalid/flutter-shopping-app)**<br />
 Bilingual e-commerce app: authentication, product catalog, cart, and complete Arabic localization with RTL on every screen.
 <br />
 <sub>`Flutter` · `Material 3` · `l10n`</sub>
